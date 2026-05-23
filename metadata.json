@@ -1,0 +1,6 @@
+{
+  "name": "Savana ATV Magelang",
+  "description": "Website informasi modern dan premium untuk Savana ATV Magelang, wisata petualangan ATV tersembunyi di Magelang dengan track sawah, hutan, sungai, dan jalur santai yang eksotis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

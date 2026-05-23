@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Inter", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium palette colors matching user instructions */
+  --color-brand-green: #1e3f16;        /* Hijau savana intensif */
+  --color-brand-green-light: #2d5c21;  /* Hijau savana */
+  --color-brand-green-accent: #6aa857; /* Hijau daun muda */
+  --color-brand-dark: #0a0b0a;         /* Hitam doff premium */
+  --color-brand-dark-light: #161a15;   /* Abu-hitam doff dengan rona forest */
+  --color-brand-soil: #82583f;         /* Coklat tanah */
+  --color-brand-orange: #fd5e12;       /* Orange sunset murni */
+  --color-brand-orange-light: #f97316; /* Orange sunset */
+  --color-brand-white: #f8fafc;        /* Putih clean modern */
+  --color-brand-clay: #a3613c;         /* Coklat tanah keoranyean */
+}
+
+/* Custom base resets */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-dark);
+  color: #f8fafc;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Premium Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-green-light);
+  border-radius: 9999px;
+  border: 2px solid var(--color-brand-dark);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-orange-light);
+}
+
+/* Custom Animations */
+@keyframes glow-pulse {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.25;
+    transform: scale(1.05);
+  }
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 6s infinite ease-in-out;
+}
+
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 15s ease infinite;
+}
+
+/* Glassmorphism utility classes */
+.blur-glass {
+  background: rgba(22, 26, 21, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.blur-glass-green {
+  background: rgba(30, 63, 22, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(106, 168, 87, 0.15);
+}
+
+.glow-green-hover {
+  transition: all 0.4s ease;
+}
+.glow-green-hover:hover {
+  box-shadow: 0 0 25px rgba(106, 168, 87, 0.25);
+  border-color: rgba(106, 168, 87, 0.4);
+}
+
+.glow-orange-hover {
+  transition: all 0.4s ease;
+}
+.glow-orange-hover:hover {
+  box-shadow: 0 0 25px rgba(253, 94, 18, 0.25);
+  border-color: rgba(253, 94, 18, 0.4);
+}
